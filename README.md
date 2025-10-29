@@ -1,6 +1,6 @@
 # Create-a-S3-bucket-and-put-objects-in-bucket-through-local-PC-using-AWS-CLI
 
-🎥 **Video Tutorial:** https://youtu.be/mxeNyaXGsJM
+🎥 **Video Tutorial:** [https://youtu.be/mxeNyaXGsJM](https://youtu.be/O1UCqlA5cq0)
 
 Step 1: Install and Configure AWS CLI
 
